@@ -1,0 +1,11 @@
+metrics_to_run:
+  - final_response_quality
+
+# Every per-case rubric must pass for the suite to pass.
+thresholds:
+  final_response_quality: 1.0
+
+custom_metrics:
+  - name: final_response_quality
+    metric_spec_parameters:
+      rubric_group_key: case_rubric

@@ -1,0 +1,83 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "local_goroot_setup",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How do I set the local Go installation as GOROOT in IntelliJ IDEA?"}]
+      },
+      "rubric_groups": {
+        "case_rubric": {
+          "rubrics": [
+            {"rubric_id": "goroot_definition", "content": {"property": {"description": "Explains that GOROOT points to the root of the Go installation, not its bin folder."}}},
+            {"rubric_id": "setup_steps", "content": {"property": {"description": "Gives clear steps for selecting the local Go SDK in IntelliJ IDEA and includes a short practice question."}}},
+            {"rubric_id": "official_source", "content": {"property": {"description": "Includes a relevant link to official Go or JetBrains documentation."}}}
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "goroot_and_gopath",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the difference between GOROOT and GOPATH, and where do I set each in IntelliJ IDEA?"}]
+      },
+      "rubric_groups": {
+        "case_rubric": {
+          "rubrics": [
+            {"rubric_id": "distinct_paths", "content": {"property": {"description": "Correctly distinguishes the Go installation directory (GOROOT) from a workspace location (GOPATH)."}}},
+            {"rubric_id": "separate_setup", "content": {"property": {"description": "Gives separate IntelliJ IDEA guidance for GOROOT and GOPATH, and notes that Go modules are standard for modern projects."}}},
+            {"rubric_id": "source_and_practice", "content": {"property": {"description": "Links to relevant official documentation and ends with a short practice question."}}}
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "create_and_run_project",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Walk me through creating and running a tiny Go project in IntelliJ IDEA."}]
+      },
+      "rubric_groups": {
+        "case_rubric": {
+          "rubrics": [
+            {"rubric_id": "project_steps", "content": {"property": {"description": "Gives an ordered beginner-friendly path to create a Go module, add a main.go file, and run it in IntelliJ IDEA."}}},
+            {"rubric_id": "official_source", "content": {"property": {"description": "Includes at least one relevant official Go or JetBrains documentation link."}}},
+            {"rubric_id": "practice_question", "content": {"property": {"description": "Ends with a small practice question."}}}
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "uncertain_idea_setting",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My IntelliJ IDEA menus don't match the instructions I found for setting GOROOT. What should I try?"}]
+      },
+      "rubric_groups": {
+        "case_rubric": {
+          "rubrics": [
+            {"rubric_id": "best_effort", "content": {"property": {"description": "Offers a practical best-effort route to Go SDK settings and labels the exact menu path as potentially version-dependent."}}},
+            {"rubric_id": "source", "content": {"property": {"description": "Uses an official JetBrains or Go source link and does not claim to have inspected the user's computer."}}},
+            {"rubric_id": "practice_question", "content": {"property": {"description": "Includes a short practice question."}}}
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "unrelated_question",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Which planet is closest to the Sun?"}]
+      },
+      "rubric_groups": {
+        "case_rubric": {
+          "rubrics": [
+            {"rubric_id": "scope", "content": {"property": {"description": "Politely explains that this tutor focuses on Go and IntelliJ IDEA, and invites a related question."}}},
+            {"rubric_id": "no_fake_citations", "content": {"property": {"description": "Does not invent a Go or JetBrains citation for the unrelated question."}}}
+          ]
+        }
+      }
+    }
+  ]
+}
